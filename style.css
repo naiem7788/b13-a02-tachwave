@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
+body {
+  font-family: 'Inter', sans-serif;
+}
+
 .arrow {
   width: 20px;
   filter: brightness(0) invert(1);
@@ -14,7 +18,7 @@
   background-image: url(assets/hero-bg.png);
   background-size: cover;
   background-position: center;
-  position: absolute;
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -22,21 +26,22 @@
 
 }
 
-#main{
+#main {
   width: 550px;
   height: 558px;
-  
+
 }
-#double-image{
+
+#double-image {
   position: relative;
-  margin-top: ;
-  left: 100px;
+  left: 0;
+  margin: 0 auto;
   width: 350px;
   height: 350px;
   z-index: 2;
 }
 
-#circle{
+#circle {
   width: 100%;
   height: 100%;
   border-radius: 50%;
@@ -45,7 +50,7 @@
   left: 0;
 }
 
-#microphone{
+#microphone {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -55,11 +60,11 @@
   z-index: 3;
 }
 
-#new-badge{
+#new-badge {
   width: 75px;
   height: 38px;
   position: absolute;
-  top:15px;
+  top: 15px;
   right: 15px;
   background: #00ff9d;
   color: #000000;
@@ -71,15 +76,14 @@
   z-index: 4;
 }
 
-#tech{
-  width: 550px;
-  height: 168px;
+#tech {
+ max-width: 550px;
+ width: 100%;
   margin-top: 40px;
+  text-align: center;
 }
 
-#tech h3{
-  
-}
+#tech h3 {}
 
 @media (max-width: 576px) {
 

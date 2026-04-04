@@ -10,7 +10,7 @@
 </head>
 
 <body>
-    <nav class="bg-[#1A0B2E] w-[1600px] h-[92px] p-[16px] items-center flex justify-around">
+    <nav class="bg-[#1A0B2E] w-full h-[92px] p-16 items-center flex justify-around">
         <div>
             <h3 class="font-bold text-[2rem]">
                 <span class="text-[#FFFFFF]">Tack</span><span class="bg-gradient-to-r from-[#F7E93F] via-[#FB09B4] to-[#9100F8]
@@ -36,23 +36,62 @@
         </div>
     </nav>
     <main>
-        <section id="container1" class="w-[1600px] h-[760px]">
+        <section id="container1" class="w-full h-[760px]">
             <div id="main">
                 <div id="double-image">
                     <img id="circle" src="assets/hero-circle.png" alt="">
                     <img id="microphone" src="assets/microphone.png" alt="">
                     <div id="new-badge">New</div>
                 </div>
-                <div id="tech">
-                    <h3 class="font-extrabold text-[4.5rem] text-[#FFFFFF] align-middle relative left-25">TechWave</h3>
-                    <p class="text-[1rem] text-[#FFFFFF] align-middle relative left-8">Your daily dose of tech insights, productivity hacks, and personal growth</p>
-                    <div class="w-[356px] h-[44px] flex justify-between align-middle">
-                        <button class="w-[201px] h-[44px] font-semibold text-[1rem] text-[#FFFFFF] bg-gradient-to-r from-[#F7E93F] via-[#FB09B4] to-[#9100F8] text-white flex items-center gap-4 px-5 rounded-[50px] hover:opacity-90 transition"><img class="w-[16.67px] h-[16.67px]" src="assets/spotify.png" alt="">Listen On Spotify</button>
-                        <button><img src="assets/message.png" alt="">Subscribe</button>
+                <div id="tech" class="text-center">
+                    <h3 class="font-extrabold text-[4.5rem] text-[#FFFFFF] align-middle text-center">TechWave</h3>
+                    <p class="text-[1rem] text-[#FFFFFF] align-middle text-center">Your daily dose of tech insights,
+                        productivity hacks, and personal growth</p>
+                    <div class="h-[44px] mt-10 flex  gap-4 justify-center items-center">
+                        <button
+                            class="w-[201px] h-[44px] font-semibold text-[1rem] text-[#FFFFFF] bg-gradient-to-r from-[#F7E93F] via-[#FB09B4] to-[#9100F8] text-white flex items-center gap-1 px-5 rounded-[50px] hover:opacity-90 transition"><img
+                                class="w-[16.67px] h-[16.67px]" src="assets/spotify.png" alt="">Listen On
+                            Spotify</button>
+                        <button
+                            class="w-[147px] h-[44px] border border-[#00FF88] font-semibold text-[1rem] text-[#00FF88] bg-transparent flex items-center gap-4 px-5 rounded-[50px] hover:opacity-90 transition"><img
+                                src="assets/message.png" alt="">Subscribe</button>
                     </div>
                 </div>
             </div>
         </section>
+        <section id="podcast" class="w-full h-[646px] bg-[#1A0B2E]">
+            <div class="mx-w-[1200px] w-full h-[222px] pt-[50px]">
+                <h3 class="h-[58px] font-bold text-[3rem] text-white text-center">
+                    About the Podcast
+                </h3>
+                <p class="h-[148px] mb-[80px] pt-[16px] font-normal text-[1rem] text-white text-center">
+                    TechWave is your go-to podcast for staying ahead in the fast-paced world of technology. <br>
+                    We break down complex topics into digestible insights, explore productivity strategies that actually
+                    work, <br>
+                    and share stories of personal growth from industry leaders. <br>
+                    <br>
+                    Join thousands of young professionals and tech enthusiasts who start their day with TechWave.
+                </p>
+            </div>
+            <div class="mx-w-[1200px] w-full h-[94px] mt-[160px] flex justify-center">
+                <div class="w-[240px] h-[94px] flex flex-col gap-[16px] ">
+                    <h1 class="font-black text-[3rem] text-[#00FF88] text-center">150K+</h1>
+                    <p class="font-normal text-[1rem] text-white text-center">Monthly Listeners</p>
+                </div>
+                <div class="w-[240px] h-[94px] flex flex-col gap-[16px] ">
+                    <h1 class="font-black text-[3rem] text-[#00FF88] text-center">200+</h1>
+                    <p class="font-normal text-[1rem] text-white text-center">Episodes Published</p>
+                </div>
+                <div class="w-[240px] h-[94px] flex flex-col gap-[16px] ">
+                    <h1 class="font-black text-[3rem] text-[#00FF88] text-center">4.9★</h1>
+                    <p class="font-normal text-[1rem] text-white text-center">Average Rating</p>
+                </div>
+                <div class="w-[240px] h-[94px] flex flex-col gap-[16px] ">
+                    <h1 class="font-black text-[3rem] text-[#00FF88] text-center">50+</h1>
+                    <p class="font-normal text-[1rem] text-white text-center">Industry Experts</p>
+                </div>
+            </div>
+        
     </main>
     <footer>
 

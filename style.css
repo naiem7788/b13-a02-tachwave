@@ -15,15 +15,15 @@ body {
 }
 
 #container1 {
-  background-image: url(assets/hero-bg.png);
+  background-image: url("./assets/hero-bg.png");
   background-size: cover;
   background-position: center;
-  position: relative;
+  background-repeat: no-repeat;
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-
 }
 
 #main {
@@ -83,7 +83,11 @@ body {
   text-align: center;
 }
 
-#tech h3 {}
+#footer {
+  background-image: url(assets/footer-bg.png);
+  background-size: cover;
+  background-position: center;
+}
 
 @media (max-width: 576px) {
 
@@ -116,6 +120,14 @@ body {
     margin: 0 auto;
   }
 
+  #container1 {
+    background-size: cover;
+    background-position: top center;
+    min-height: auto;
+    padding: 60px 16px;
+
+  }
+
   #double-image {
     width: 200px;
     height: 200px;
@@ -142,27 +154,31 @@ body {
     font-size: 0.875rem;
   }
 
-  #spotify{
+  #spotify {
     padding: 0;
     font-size: 1rem;
   }
+
   #tech button {
     width: 100%;
     justify-content: center;
   }
 
-  #Podcast{
+  #Podcast {
     width: 100%;
     margin: 0 auto;
   }
-  #podcast h3{
+
+  #podcast h3 {
     font-size: 2.3rem;
   }
-  #listeners{
+
+  #listeners {
+    padding: 20px 16px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
-    align-items: center;
+    justify-content:center ;
   }
 
 
@@ -171,11 +187,55 @@ body {
     height: auto;
   }
 
-    #why-tacewave h1{
-      font-size: 2rem;
-    }
-    #card{
-      display: flex;
-      flex-direction: column;
-    }
+  #why-tacewave h1 {
+    font-size: 1.5rem;
+  }
+
+  #card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #episode {
+    padding: 60px 16px;
+  }
+
+  #episode h3 {
+    font-size: 2rem;
+  }
+
+  #media {
+    width: 100%;
+    margin-bottom: 20px;
+    flex-direction: column;
+  }
+
+  #host {
+    width: 100%;
+  }
+
+  #host1 {
+    flex-direction: column;
+  }
+
+  #host h2 {
+    font-size: 2rem;
+  }
+
+  #footer {
+    width: 100%;
+    background-size: cover;
+    background-position: center top;
+    padding: 40px 16px;
+  }
+
+  #footer h3 {
+    font-size: 2rem;
+  }
+
+  #social {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+  }
 }
